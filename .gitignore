@@ -1,0 +1,6 @@
+# Ignorar archivos de entorno con contraseñas
+.env
+
+# Ignorar carpetas del sistema operativo
+.DS_Store
+Thumbs.db
